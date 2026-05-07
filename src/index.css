@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-forest: #004433;
+  --color-forest-light: #006644;
+  --color-gold: #FFB81C;
+  --color-charcoal: #1A1A1A;
+  --color-charcoal-light: #262626;
+  --color-charcoal-accent: #2a2a2a;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased text-white bg-charcoal;
+  }
+}
+
+.heading-gold-gradient {
+  background: linear-gradient(to right, #FFB81C, #F9A825);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.vertical-text {
+  writing-mode: vertical-rl;
+}
